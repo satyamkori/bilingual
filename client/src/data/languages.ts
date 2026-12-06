@@ -1,0 +1,82 @@
+import type { LanguageOption } from '../types/translator';
+
+export const AUTO_DETECT_OPTION: LanguageOption = {
+  code: 'auto',
+  name: 'Auto-Detect',
+  nativeName: 'Automatic detection',
+  speechCode: 'en-US',
+};
+
+export const LANGUAGES: LanguageOption[] = [
+  { code: 'en', name: 'English', nativeName: 'English', speechCode: 'en-US' },
+  { code: 'es', name: 'Spanish', nativeName: 'Español', speechCode: 'es-ES' },
+  { code: 'fr', name: 'French', nativeName: 'Français', speechCode: 'fr-FR' },
+  { code: 'de', name: 'German', nativeName: 'Deutsch', speechCode: 'de-DE' },
+  { code: 'it', name: 'Italian', nativeName: 'Italiano', speechCode: 'it-IT' },
+  { code: 'pt', name: 'Portuguese', nativeName: 'Português', speechCode: 'pt-BR' },
+  { code: 'ru', name: 'Russian', nativeName: 'Русский', speechCode: 'ru-RU' },
+  { code: 'ja', name: 'Japanese', nativeName: '日本語', speechCode: 'ja-JP' },
+  { code: 'ko', name: 'Korean', nativeName: '한국어', speechCode: 'ko-KR' },
+  { code: 'zh', name: 'Chinese (Simplified)', nativeName: '简体中文', speechCode: 'zh-CN' },
+  { code: 'zh-TW', name: 'Chinese (Traditional)', nativeName: '繁體中文', speechCode: 'zh-TW' },
+  { code: 'ar', name: 'Arabic', nativeName: 'العربية', speechCode: 'ar-SA', rtl: true },
+  { code: 'hi', name: 'Hindi', nativeName: 'हिन्दी', speechCode: 'hi-IN' },
+  { code: 'bn', name: 'Bengali', nativeName: 'বাংলা', speechCode: 'bn-IN' },
+  { code: 'pa', name: 'Punjabi', nativeName: 'ਪੰਜਾਬੀ', speechCode: 'pa-IN' },
+  { code: 'ta', name: 'Tamil', nativeName: 'தமிழ்', speechCode: 'ta-IN' },
+  { code: 'te', name: 'Telugu', nativeName: 'తెలుగు', speechCode: 'te-IN' },
+  { code: 'mr', name: 'Marathi', nativeName: 'मराठी', speechCode: 'mr-IN' },
+  { code: 'ur', name: 'Urdu', nativeName: 'اردو', speechCode: 'ur-PK', rtl: true },
+  { code: 'tr', name: 'Turkish', nativeName: 'Türkçe', speechCode: 'tr-TR' },
+  { code: 'nl', name: 'Dutch', nativeName: 'Nederlands', speechCode: 'nl-NL' },
+  { code: 'pl', name: 'Polish', nativeName: 'Polski', speechCode: 'pl-PL' },
+  { code: 'sv', name: 'Swedish', nativeName: 'Svenska', speechCode: 'sv-SE' },
+  { code: 'da', name: 'Danish', nativeName: 'Dansk', speechCode: 'da-DK' },
+  { code: 'no', name: 'Norwegian', nativeName: 'Norsk', speechCode: 'nb-NO' },
+  { code: 'fi', name: 'Finnish', nativeName: 'Suomi', speechCode: 'fi-FI' },
+  { code: 'el', name: 'Greek', nativeName: 'Ελληνικά', speechCode: 'el-GR' },
+  { code: 'he', name: 'Hebrew', nativeName: 'עברית', speechCode: 'he-IL', rtl: true },
+  { code: 'th', name: 'Thai', nativeName: 'ไทย', speechCode: 'th-TH' },
+  { code: 'vi', name: 'Vietnamese', nativeName: 'Tiếng Việt', speechCode: 'vi-VN' },
+  { code: 'id', name: 'Indonesian', nativeName: 'Bahasa Indonesia', speechCode: 'id-ID' },
+  { code: 'ms', name: 'Malay', nativeName: 'Bahasa Melayu', speechCode: 'ms-MY' },
+  { code: 'uk', name: 'Ukrainian', nativeName: 'Українська', speechCode: 'uk-UA' },
+  { code: 'cs', name: 'Czech', nativeName: 'Čeština', speechCode: 'cs-CZ' },
+  { code: 'ro', name: 'Romanian', nativeName: 'Română', speechCode: 'ro-RO' },
+  { code: 'hu', name: 'Hungarian', nativeName: 'Magyar', speechCode: 'hu-HU' },
+  { code: 'sk', name: 'Slovak', nativeName: 'Slovenčina', speechCode: 'sk-SK' },
+  { code: 'bg', name: 'Bulgarian', nativeName: 'Български', speechCode: 'bg-BG' },
+  { code: 'hr', name: 'Croatian', nativeName: 'Hrvatski', speechCode: 'hr-HR' },
+  { code: 'sr', name: 'Serbian', nativeName: 'Српски', speechCode: 'sr-RS' },
+  { code: 'sl', name: 'Slovenian', nativeName: 'Slovenščina', speechCode: 'sl-SI' },
+  { code: 'lt', name: 'Lithuanian', nativeName: 'Lietuvių', speechCode: 'lt-LT' },
+  { code: 'lv', name: 'Latvian', nativeName: 'Latviešu', speechCode: 'lv-LV' },
+  { code: 'et', name: 'Estonian', nativeName: 'Eesti', speechCode: 'et-EE' },
+  { code: 'fa', name: 'Persian', nativeName: 'فارسی', speechCode: 'fa-IR', rtl: true },
+  { code: 'sw', name: 'Swahili', nativeName: 'Kiswahili', speechCode: 'sw-KE' },
+  { code: 'af', name: 'Afrikaans', nativeName: 'Afrikaans', speechCode: 'af-ZA' },
+  { code: 'ca', name: 'Catalan', nativeName: 'Català', speechCode: 'ca-ES' },
+  { code: 'eu', name: 'Basque', nativeName: 'Euskara', speechCode: 'eu-ES' },
+  { code: 'gl', name: 'Galician', nativeName: 'Galego', speechCode: 'gl-ES' },
+  { code: 'is', name: 'Icelandic', nativeName: 'Íslenska', speechCode: 'is-IS' },
+  { code: 'ga', name: 'Irish', nativeName: 'Gaeilge', speechCode: 'ga-IE' },
+  { code: 'cy', name: 'Welsh', nativeName: 'Cymraeg', speechCode: 'cy-GB' },
+  { code: 'tl', name: 'Filipino (Tagalog)', nativeName: 'Filipino', speechCode: 'fil-PH' },
+  { code: 'ne', name: 'Nepali', nativeName: 'नेपाली', speechCode: 'ne-NP' },
+  { code: 'si', name: 'Sinhala', nativeName: 'සිංහල', speechCode: 'si-LK' },
+  { code: 'km', name: 'Khmer', nativeName: 'ខ្មែរ', speechCode: 'km-KH' },
+  { code: 'lo', name: 'Lao', nativeName: 'ລາວ', speechCode: 'lo-LA' },
+  { code: 'my', name: 'Myanmar (Burmese)', nativeName: 'မြန်မာ', speechCode: 'my-MM' },
+];
+
+export const SOURCE_LANGUAGES: LanguageOption[] = [AUTO_DETECT_OPTION, ...LANGUAGES];
+
+export function getLanguageByCode(code: string): LanguageOption {
+  if (code === 'auto') return AUTO_DETECT_OPTION;
+  return LANGUAGES.find((l) => l.code === code) || {
+    code,
+    name: code.toUpperCase(),
+    nativeName: code,
+    speechCode: code,
+  };
+}
